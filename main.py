@@ -12,21 +12,20 @@ from game.levels import *
 screen_width = 1000
 screen_height = 750
 screen = pygame.display.set_mode((screen_width, screen_height))
-pygame.display.set_caption("Japan adventure")
+pygame.display.set_caption("Taiyaki")
 
 background = pygame.image.load("assets/menu_background.png").convert()
 background = pygame.transform.scale(background, (screen_width, screen_height))
 
 game_background = pygame.image.load("assets/levels/level0.png").convert()
 game_background = pygame.transform.scale(game_background, (screen_width, screen_height))
-
 menu = menu()
 help = help()
 leaves = leaves()
 player = player()
 level_select = level_select()
 clock = pygame.time.Clock()
-level = level()
+level = level(screen)
 
 run = True
 current_scene = "menu"
@@ -60,6 +59,8 @@ async def main():
                 if mouse_option != None:
                     selected_level = mouse_option
                     current_scene = "game"
+            elif current_scene == "game":
+                level.tutorial_cutscene(event)
 
         if current_scene == "menu":
             screen.blit(background, (0, 0))
