@@ -1,5 +1,7 @@
 # Japan adventure
 
+![Screenshot](assets/screenshot.png)
+
 # How the game works
 7 * 12 = 84 levels (yay)
 one level for each day of the week (yes the math is very unrealistic)
@@ -14,7 +16,7 @@ then you die of a disease you caught on the way
 
 # Ai usage
 ai usage - using asyncio and pygbag to allow playing on web
-game/player.py has like 20% of the code in that script done by me, i need to fix that later
+game/player.py, levels.py, cutscene.py, level_select.py, player.py - ~20% of it was modified to work except cutscene and levels which are fully ai
 
 # Credits
 voice acting will be done by me,
