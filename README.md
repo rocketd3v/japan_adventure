@@ -15,8 +15,7 @@ and on the end of day 84, you finally reunite with the child and the parents all
 then you die of a disease you caught on the way
 
 # Ai usage
-ai usage - using asyncio and pygbag to allow playing on web
-game/player.py, levels.py, cutscene.py, level_select.py, player.py - ~20% of it was modified to work except cutscene and levels which are fully ai
+setting up git to connect with godot
 
 # Credits
 voice acting will be done by me,
