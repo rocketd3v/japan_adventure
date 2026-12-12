@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://uwnjem4vadm6"]
+
+[ext_resource type="Script" uid="uid://cvya7s8ce053s" path="res://scenes/player.gd" id="1_3vyb7"]
+[ext_resource type="PackedScene" uid="uid://cf8su8lt27n4q" path="res://assets/player/cat.gltf" id="2_g2els"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g2els"]
+size = Vector3(0.6533203, 1, 1)
+
+[node name="player" type="RigidBody3D" unique_id=483906458]
+axis_lock_angular_x = true
+axis_lock_angular_y = true
+axis_lock_angular_z = true
+script = ExtResource("1_3vyb7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1672223940]
+transform = Transform3D(4.2708936, 0, 0, 0, 3.7164433, 0, 0, 0, 5.0794897, -0.05176997, 2.0045192, -3.7697456)
+shape = SubResource("BoxShape3D_g2els")
+
+[node name="twist_pivot" type="Node3D" parent="." unique_id=437804715]
+
+[node name="pitch_pivot" type="Node3D" parent="twist_pivot" unique_id=2130591708]
+
+[node name="Camera3D" type="Camera3D" parent="twist_pivot/pitch_pivot" unique_id=1000981607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.464714, 8.156935)
+
+[node name="blockbench_export" parent="." unique_id=1378264815 instance=ExtResource("2_g2els")]
+transform = Transform3D(-0.1, 0, -8.742278e-09, 0, 0.1, 0, 8.742278e-09, 0, -0.1, 0, 0, -3)

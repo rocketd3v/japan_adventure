@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://vbirxngytgbc"]
+
+[ext_resource type="Script" uid="uid://dlgb37nalgx68" path="res://scenes/main_menu.gd" id="1_o5qli"]
+
+[node name="main" type="Control" unique_id=2129679943]
+layout_mode = 3
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_top = 146.0
+offset_bottom = 146.0
+grow_horizontal = 2
+script = ExtResource("1_o5qli")
+
+[node name="button_manager" type="Control" parent="." unique_id=447268434]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="play" type="Button" parent="button_manager" unique_id=337796252]
+texture_filter = 2
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -165.0
+offset_top = 45.0
+offset_right = -123.99999
+offset_bottom = 76.0
+grow_horizontal = 2
+scale = Vector2(6.300033, 3.319225)
+text = "Play"
+
+[node name="help" type="Button" parent="button_manager" unique_id=1874668686]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -171.00002
+offset_top = 177.00002
+offset_right = -127.000015
+offset_bottom = 208.00002
+grow_horizontal = 2
+scale = Vector2(6.1921587, 3.3516846)
+text = "Help
+"
+
+[node name="settings" type="Button" parent="button_manager" unique_id=283723977]
+layout_mode = 0
+offset_left = -152.0
+offset_top = 313.0
+offset_right = -82.0
+offset_bottom = 344.0
+scale = Vector2(4.1113296, 3.8021448)
+text = "Settings"
+
+[node name="quit" type="Button" parent="button_manager" unique_id=537073302]
+layout_mode = 0
+offset_left = -152.00002
+offset_top = 470.0
+offset_right = -110.000015
+offset_bottom = 501.0
+scale = Vector2(6.8493705, 3.2415962)
+text = "Quit"
+
+[node name="Label" type="Label" parent="." unique_id=331717566]
+layout_mode = 0
+offset_left = -380.00003
+offset_top = -179.0
+offset_right = -325.00003
+offset_bottom = -156.0
+scale = Vector2(14.361627, 9.716893)
+text = "Taiyaki"
+
+[connection signal="pressed" from="button_manager/play" to="." method="play_pressed"]
+[connection signal="pressed" from="button_manager/help" to="." method="help_pressed"]
+[connection signal="pressed" from="button_manager/settings" to="." method="settings_pressed"]
+[connection signal="pressed" from="button_manager/quit" to="." method="quit_pressed"]
