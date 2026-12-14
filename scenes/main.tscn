@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://vbirxngytgbc"]
 
 [ext_resource type="Script" uid="uid://dlgb37nalgx68" path="res://scenes/main_menu.gd" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://ddqe6vh462ek0" path="res://assets/menu_background.png" id="2_0wfyh"]
 
 [node name="main" type="Control" unique_id=2129679943]
 layout_mode = 3
@@ -10,12 +11,21 @@ anchor_right = 0.5
 offset_top = 146.0
 offset_bottom = 146.0
 grow_horizontal = 2
+scale = Vector2(3.019353, 2.5482717)
 script = ExtResource("1_o5qli")
+
+[node name="MenuBackground" type="Sprite2D" parent="." unique_id=518865682]
+position = Vector2(9.604706, 257.42938)
+scale = Vector2(0.5760686, 0.54478973)
+texture = ExtResource("2_0wfyh")
 
 [node name="button_manager" type="Control" parent="." unique_id=447268434]
 anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 11.260712
+offset_top = 68.67399
+offset_right = 51.26071
+offset_bottom = 108.67399
+scale = Vector2(0.88076955, 0.84303033)
 
 [node name="play" type="Button" parent="button_manager" unique_id=337796252]
 texture_filter = 2
@@ -65,11 +75,11 @@ text = "Quit"
 
 [node name="Label" type="Label" parent="." unique_id=331717566]
 layout_mode = 0
-offset_left = -380.00003
-offset_top = -179.0
-offset_right = -325.00003
-offset_bottom = -156.0
-scale = Vector2(14.361627, 9.716893)
+offset_left = -207.66039
+offset_top = -53.369503
+offset_right = -152.66039
+offset_bottom = -30.369503
+scale = Vector2(6.520034, 5.9937334)
 text = "Taiyaki"
 
 [connection signal="pressed" from="button_manager/play" to="." method="play_pressed"]
